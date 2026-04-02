@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Einstein Joias</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>✨ Einstein Joias</h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="carrinho.html">Carrinho (0)</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SEÇÃO PRINCIPAL -->
+    <section class="contato-page">
+        <div class="container">
+            <h1>Entre em Contato</h1>
+            <p class="subtitulo">Temos prazer em ouvir você. Envie uma mensagem!</p>
+
+            <div class="contato-container">
+                <!-- INFORMAÇÕES DE CONTATO -->
+                <div class="info-contato">
+                    <h2>Informações de Contato</h2>
+                    
+                    <div class="info-item">
+                        <h3>📧 Email</h3>
+                        <p><a href="mailto:contato@joiaselegantes.com">contato@joiaselegantes.com</a></p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>📱 Telefone</h3>
+                        <p><a href="tel:+5511999999999">(11) 9999-9999</a></p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>📍 Endereço</h3>
+                        <p>Rua das Joias, 123<br>São Paulo, SP 01000-000<br>Brasil</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>⏰ Horário de Funcionamento</h3>
+                        <p>Segunda a Sexta: 9h - 18h<br>Sábado: 10h - 16h<br>Domingo: Fechado</p>
+                    </div>
+                </div>
+
+                <!-- FORMULÁRIO DE CONTATO -->
+                <div class="formulario-contato">
+                    <h2>Envie uma Mensagem</h2>
+                    <form id="formulario-contato">
+                        <div class="form-group">
+                            <label for="nome">Nome *</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="assunto">Assunto *</label>
+                            <select id="assunto" name="assunto" required>
+                                <option value="">Selecione um assunto</option>
+                                <option value="duvida">Dúvida sobre Produto</option>
+                                <option value="pedido">Informações sobre Pedido</option>
+                                <option value="reclamacao">Reclamação</option>
+                                <option value="sugestao">Sugestão</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem *</label>
+                            <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sobre Nós</h4>
+                    <p>Einstein Joias é sua loja de confiança para joias premium desde 2024.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Serviço</a></li>
+                        <li><a href="#">Fale Conosco</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Email: contato@joiaselegantes.com</p>
+                    <p>Telefone: (11) 9999-9999</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Einstein Joias. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .contato-page {
+            padding: 40px 16px;
+            min-height: 600px;
+        }
+
+        .contato-page h1 {
+            text-align: center;
+            font-family: 'Georgia', serif;
+            font-size: 36px;
+            margin-bottom: 10px;
+            color: #2c2c2c;
+        }
+
+        .subtitulo {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 16px;
+        }
+
+        .contato-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .info-contato h2,
+        .formulario-contato h2 {
+            font-family: 'Georgia', serif;
+            font-size: 24px;
+            color: #2c2c2c;
+            margin-bottom: 20px;
+        }
+
+        .info-item {
+            margin-bottom: 30px;
+        }
+
+        .info-item h3 {
+            color: #d4af37;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .info-item p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .info-item a {
+            color: #e91e63;
+            text-decoration: none;
+        }
+
+        .info-item a:hover {
+            text-decoration: underline;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #2c2c2c;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #d4af37;
+            box-shadow: 0 0 5px rgba(212, 175, 55, 0.3);
+        }
+
+        .formulario-contato .btn {
+            width: 100%;
+            padding: 15px;
+            font-size: 16px;
+        }
+
+        @media (max-width: 768px) {
+            .contato-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .contato-page h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

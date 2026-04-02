@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Einstein Joias</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>✨ Einstein Joias</h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="carrinho.html">Carrinho (0)</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SEÇÃO PRINCIPAL -->
+    <section class="produtos-page">
+        <div class="container">
+            <h1>Nossos Produtos</h1>
+            
+            <!-- FILTROS (será implementado com PHP depois) -->
+            <div class="filtros">
+                <label>Filtrar por Categoria:</label>
+                <select id="filtro-categoria">
+                    <option value="">Todas as Categorias</option>
+                    <option value="aneis">Anéis</option>
+                    <option value="colares">Colares</option>
+                    <option value="brincos">Brincos</option>
+                    <option value="pulseiras">Pulseiras</option>
+                </select>
+            </div>
+
+            <!-- GRID DE PRODUTOS -->
+            <div class="produtos-grid">
+                <!-- PRODUTO 1 -->
+                <div class="produto-card">
+                    <div class="produto-imagem">
+                        <img src="images/placeholder.jpg" alt="Anel de Ouro 18K">
+                    </div>
+                    <div class="produto-info">
+                        <h3>Anel de Ouro 18K</h3>
+                        <p class="categoria">Anéis</p>
+                        <p class="descricao">Anel elegante em ouro 18 quilates com acabamento polido</p>
+                        <p class="preco">R$ 1.200,00</p>
+                        <button class="btn btn-secondary btn-adicionar" 
+                                data-id="1" 
+                                data-nome="Anel de Ouro 18K" 
+                                data-preco="1200">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PRODUTO 2 -->
+                <div class="produto-card">
+                    <div class="produto-imagem">
+                        <img src="images/placeholder.jpg" alt="Colar com Diamante">
+                    </div>
+                    <div class="produto-info">
+                        <h3>Colar com Diamante</h3>
+                        <p class="categoria">Colares</p>
+                        <p class="descricao">Colar sofisticado com diamante natural certificado</p>
+                        <p class="preco">R$ 2.500,00</p>
+                        <button class="btn btn-secondary btn-adicionar" 
+                                data-id="2" 
+                                data-nome="Colar com Diamante" 
+                                data-preco="2500">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PRODUTO 3 -->
+                <div class="produto-card">
+                    <div class="produto-imagem">
+                        <img src="images/placeholder.jpg" alt="Brincos de Pérola">
+                    </div>
+                    <div class="produto-info">
+                        <h3>Brincos de Pérola</h3>
+                        <p class="categoria">Brincos</p>
+                        <p class="descricao">Brincos delicados com pérolas naturais importadas</p>
+                        <p class="preco">R$ 800,00</p>
+                        <button class="btn btn-secondary btn-adicionar" 
+                                data-id="3" 
+                                data-nome="Brincos de Pérola" 
+                                data-preco="800">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PRODUTO 4 -->
+                <div class="produto-card">
+                    <div class="produto-imagem">
+                        <img src="images/placeholder.jpg" alt="Pulseira de Prata">
+                    </div>
+                    <div class="produto-info">
+                        <h3>Pulseira de Prata</h3>
+                        <p class="categoria">Pulseiras</p>
+                        <p class="descricao">Pulseira em prata 925 com design moderno</p>
+                        <p class="preco">R$ 450,00</p>
+                        <button class="btn btn-secondary btn-adicionar" 
+                                data-id="4" 
+                                data-nome="Pulseira de Prata" 
+                                data-preco="450">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PRODUTO 5 -->
+                <div class="produto-card">
+                    <div class="produto-imagem">
+                        <img src="images/placeholder.jpg" alt="Anel de Noivado">
+                    </div>
+                    <div class="produto-info">
+                        <h3>Anel de Noivado</h3>
+                        <p class="categoria">Anéis</p>
+                        <p class="descricao">Anel de noivado com diamante brilhante</p>
+                        <p class="preco">R$ 3.500,00</p>
+                        <button class="btn btn-secondary btn-adicionar" 
+                                data-id="5" 
+                                data-nome="Anel de Noivado" 
+                                data-preco="3500">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PRODUTO 6 -->
+                <div class="produto-card">
+                    <div class="produto-imagem">
+                        <img src="images/placeholder.jpg" alt="Colar de Corrente">
+                    </div>
+                    <div class="produto-info">
+                        <h3>Colar de Corrente</h3>
+                        <p class="categoria">Colares</p>
+                        <p class="descricao">Colar em corrente de ouro com pingente</p>
+                        <p class="preco">R$ 950,00</p>
+                        <button class="btn btn-secondary btn-adicionar" 
+                                data-id="6" 
+                                data-nome="Colar de Corrente" 
+                                data-preco="950">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sobre Nós</h4>
+                    <p>Einstein Joias é sua loja de confiança para joias premium desde 2024.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Serviço</a></li>
+                        <li><a href="#">Fale Conosco</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Email: contato@joiaselegantes.com</p>
+                    <p>Telefone: (11) 9999-9999</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Einstein Joias. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .produtos-page {
+            padding: 40px 16px;
+            min-height: 600px;
+        }
+
+        .produtos-page h1 {
+            text-align: center;
+            font-family: 'Georgia', serif;
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: #2c2c2c;
+        }
+
+        .filtros {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .filtros label {
+            font-weight: 600;
+            margin-right: 10px;
+        }
+
+        .filtros select {
+            padding: 10px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .produto-info .categoria {
+            color: #d4af37;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .produto-info .descricao {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+    </style>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
